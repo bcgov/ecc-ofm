@@ -22,6 +22,8 @@ jobs:
   openshift-ci-cd:
     name: Tag Image
     # ubuntu-20.04 can also be used.
+    permissions:
+      contents: write
     runs-on: ubuntu-24.04
     environment: dev
 

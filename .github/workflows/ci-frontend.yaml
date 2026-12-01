@@ -28,6 +28,9 @@ on:
       - 'frontend/package-lock.json'
       - 'frontend/Dockerfile'
 
+permissions:
+  contents: read
+
 jobs:
   test:
     name: Run ESLint
