@@ -204,6 +204,7 @@ jobs:
     needs: openshift-ci-cd
     permissions:
       contents: read
+      issues: write
     runs-on: ubuntu-24.04
     environment: dev
     steps:
